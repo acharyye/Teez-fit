@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Progress photos stay on the phone (owner, 19 Nov): never in Android's
+     cloud backup. They live in the app's files folder, progress_photos/. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="progress_photos/"/>
+    </cloud-backup>
+</data-extraction-rules>

@@ -1,0 +1,11 @@
+name: engine
+description: Progressive-overload prescription engine, algorithm v1.2 (pure Dart, no Flutter).
+version: 1.2.0
+publish_to: none
+
+environment:
+  sdk: ^3.9.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0
